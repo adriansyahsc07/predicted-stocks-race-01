@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+garuda-state.json
+garuda-state.dryrun.json
+garuda-state*.json.tmp
